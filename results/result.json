@@ -1,0 +1,17 @@
+{
+ "name": "vla4_openvla",
+ "group": "P4_VLA",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, below the mean-action error",
+ "metric": "normalised action error (lower is better)",
+ "value": 0.0232,
+ "chance": 0.7821,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.088,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 08:09",
+ "notes": "OpenVLA 7B (Kim et al. 2024), LIBERO-Spatial fine-tune; weights openvla/openvla-7b-finetuned-libero-spatial; 200 frames of 8 LIBERO episodes, open loop; error per dimension [0.01, 0.01, 0.02, 0.03, 0.04, 0.04, 0.01]; authors data; peak VRAM 14.4 GiB; seed 777"
+}
